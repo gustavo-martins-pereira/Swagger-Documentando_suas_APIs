@@ -26,6 +26,12 @@
 - Adicionar um link para uma documentação externa com `externalDocs`, na raiz do documento.
 
 ## 03 - Definindo Endpoints
+- Definir os endpoints da API em `paths`, organizados por URL e verbo HTTP;
+- Informar os servidores da API em `servers` para disparar requisições pela própria documentação;
+- Descrever as respostas possíveis em `responses`, com código de status, formato e estrutura dos dados;
+- Utilizar `schema` para definir a estrutura do conteúdo e `example` para mostrar um exemplo pronto;
+- Definir parâmetros da requisição com `parameters`, em um verbo específico ou em todos os verbos de uma URL;
+- Descrever os dados enviados no corpo da requisição com `requestBody`.
 
 ## 04 - Schemas
 
