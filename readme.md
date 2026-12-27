@@ -19,6 +19,11 @@
 - Compreender que a documentação segue um formato específico, interpretado pelas ferramentas do Swagger.
 
 ## 02 - Definindo a API
+- Simular uma API com o MockAPI, sem depender de linguagem ou instalação;
+- Iniciar um documento OpenAPI em YAML, informando a versão da especificação com a chave `openapi`;
+- Descrever a API no objeto `info`, com título, descrição e versão;
+- Informar os termos de serviço, o contato e a licença com `termsOfService`, `contact` e `license`;
+- Adicionar um link para uma documentação externa com `externalDocs`, na raiz do documento.
 
 ## 03 - Definindo Endpoints
 
