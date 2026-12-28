@@ -34,6 +34,12 @@
 - Descrever os dados enviados no corpo da requisição com `requestBody`.
 
 ## 04 - Schemas
+- Centralizar definições reutilizáveis em `components`, evitando repetição na documentação;
+- Criar tipos em `schemas`, com título, descrição e restrições de valores;
+- Definir objetos com `type: object`, descrevendo cada campo em `properties`;
+- Referenciar componentes em outros pontos do documento com `$ref`;
+- Definir arrays com `type: array`, informando em `items` o que existe dentro da lista;
+- Conhecer os tipos de dados disponíveis e seus formatos, como `date-time` e `double`.
 
 ## 05 - Segurança
 
