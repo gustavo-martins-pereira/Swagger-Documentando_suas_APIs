@@ -42,5 +42,10 @@
 - Conhecer os tipos de dados disponíveis e seus formatos, como `date-time` e `double`.
 
 ## 05 - Segurança
+- Compreender o fluxo de autenticação por token, do login ao envio nas próximas requisições;
+- Definir a forma de autenticação da API em `securitySchemes`, dentro de `components`;
+- Configurar a autenticação por token com `type: http` e `scheme: bearer`;
+- Exigir autorização com `security`, em uma operação específica ou em toda a API;
+- Utilizar o botão **Authorize** do Swagger UI para enviar o token nas requisições.
 
 ## 06 - Infra Própria
